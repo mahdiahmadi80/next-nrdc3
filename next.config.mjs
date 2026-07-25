@@ -8,6 +8,7 @@ const nextConfig = {
       }
     ]
   },
+  cacheComponents:true
   /* config options here */
 };
 
